@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Cordless drill",
+    "category": "Power tools",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Circular saw",
+    "category": "Power tools",
+    "available": false
+  },
+  {
+    "id": 3,
+    "name": "Orbital sander",
+    "category": "Power tools",
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "Extension ladder",
+    "category": "Ladders",
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "Step ladder",
+    "category": "Ladders",
+    "available": false
+  },
+  {
+    "id": 6,
+    "name": "Pipe wrench",
+    "category": "Plumbing",
+    "available": true
+  },
+  {
+    "id": 7,
+    "name": "Drain snake",
+    "category": "Plumbing",
+    "available": true
+  },
+  {
+    "id": 8,
+    "name": "Hedge trimmer",
+    "category": "Garden",
+    "available": false
+  },
+  {
+    "id": 9,
+    "name": "Lawn aerator",
+    "category": "Garden",
+    "available": true
+  },
+  {
+    "id": 10,
+    "name": "Wheelbarrow",
+    "category": "Garden",
+    "available": true
+  },
+  {
+    "id": 11,
+    "name": "Stud finder",
+    "category": "Hand tools",
+    "available": true
+  },
+  {
+    "id": 12,
+    "name": "Tile cutter",
+    "category": "Hand tools",
+    "available": true
+  }
+]
